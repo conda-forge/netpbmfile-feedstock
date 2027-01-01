@@ -1,6 +1,6 @@
 {% set name = "netpbmfile" %}
-{% set version = "2026.10.15" %}
-{% set sha256 = "fd8b646c34aeccfe7f7dc221843790a558fa2c5ede6d8d8df795010b14f4c4ba" %}
+{% set version = "2027.1.1" %}
+{% set sha256 = "a6e0c9f70187309b144138e17cb98bda352da37e6f22d475c05c3ece82516cda" %}
 {% set python_min = "3.12" %}
 
 package:
